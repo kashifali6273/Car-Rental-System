@@ -1,0 +1,9 @@
+==== Car Rental Invoice ====
+Rental ID: R001
+Customer: kashif (C001)
+Email: k@gmail.com
+Vehicle: www www (V001)
+Days Rented: 12
+Rate/Day: $12.00
+Total: $144.00
+============================

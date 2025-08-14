@@ -1,0 +1,41 @@
+[
+    {
+        "user_id": "A001",
+        "name": "Admin",
+        "email": "admin@admin.com",
+        "password": "admin123",
+        "role": "admin"
+    },
+    {
+        "user_id": "C001",
+        "name": "kashif  ali",
+        "email": "k@gmail.com",
+        "password": "123",
+        "role": "customer",
+        "license_number": "111"
+    },
+    {
+        "user_id": "C002",
+        "name": "ali",
+        "email": "a@gamil.com",
+        "password": "123",
+        "role": "customer",
+        "license_number": "22"
+    },
+    {
+        "user_id": "C003",
+        "name": "ka@gmail.com",
+        "email": "ka@gmail.com",
+        "password": "123",
+        "role": "customer",
+        "license_number": "123"
+    },
+    {
+        "user_id": "C004",
+        "name": "kasif",
+        "email": "kk@gmail.com",
+        "password": "123",
+        "role": "customer",
+        "license_number": "232"
+    }
+]

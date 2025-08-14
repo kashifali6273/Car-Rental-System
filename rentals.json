@@ -1,0 +1,8 @@
+[
+    {
+        "rental_id": "R002",
+        "customer_id": "C004",
+        "vehicle_id": "V001",
+        "days": 12
+    }
+]
